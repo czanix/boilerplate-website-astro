@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-czanix-primary: #0070F3;
+  --color-czanix-secondary: #000000;
+  --color-czanix-accent: #111111;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  @apply bg-black text-white antialiased selection:bg-czanix-primary selection:text-white;
+}
